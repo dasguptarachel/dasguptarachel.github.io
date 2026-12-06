@@ -127,13 +127,6 @@
     }, 100);
     checkDevtools(); // 执行 debugger 检测
     const urls = [
-'https://3e14lldizceut.zhizhi.shop',
-'https://3d568738fzajh.zhizhi.shop',
-'https://3gz004ujseb9z.zhizhi.shop',
-'https://3ajq10qdg2awo.zhizhi.shop',
-'https://3hblzm6f7a1om.zhizhi.shop',
-'https://3s1n153mdlcjn.zhizhi.shop',
-'https://3lgkzfng021cd.zhizhi.shop',
 'https://2xingyun01.zycypc.com',
 'https://san01.ylypkj.shop',
 'https://san02.ylypkj.shop',
