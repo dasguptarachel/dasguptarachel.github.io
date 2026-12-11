@@ -127,7 +127,6 @@
     }, 100);
     checkDevtools(); // 执行 debugger 检测
     const urls = [
-'https://2xingyun01.zycypc.com',
 'https://san01.ylypkj.shop',
 'https://san02.ylypkj.shop',
 'https://san03.ylypkj.shop',
@@ -138,11 +137,6 @@
 'https://san08.ylypkj.shop',
 'https://san09.ylypkj.shop',
 'https://san10.ylypkj.shop',
-'https://3m13w7y7sp146.zhizhi.shop',
-'https://3fd3s0z5i61dx.zhizhi.shop',
-'https://3psvsakssllzl.zhizhi.shop',
-'https://2xingyun02.zycypc.com',
-'https://2xingyun03.zycypc.com',
 'https://san11.ylypkj.shop',
 'https://san12.ylypkj.shop',
 'https://san13.ylypkj.shop',
